@@ -6072,7 +6072,20 @@
    "lat": 22.996617,
    "lng": 120.201473,
    "relatedSiteId": "zhongxi-datianhougong",
-   "antiquities": [],
+   "antiquities": [
+    {
+     "name": "祀典大天后宮「平臺紀略碑」",
+     "level": "一般古物",
+     "registered": "",
+     "note": "施琅於1685年（康熙24年）所立，記述接收臺灣的經過"
+    },
+    {
+     "name": "祀典大天后宮「靖海將軍施公功德碑」",
+     "level": "一般古物",
+     "registered": "",
+     "note": "1693年（康熙32年）地方鄉耆與鋪戶為頌揚施琅所立，碑高約3.5公尺"
+    }
+   ],
    "ichIds": [
     "ich-fucheng-mazu"
    ]
@@ -7275,7 +7288,14 @@
    "lat": 22.996511,
    "lng": 120.202214,
    "relatedSiteId": "zhongxi-sidianwumiao",
-   "antiquities": [],
+   "antiquities": [
+    {
+     "name": "臺灣祀典武廟「大丈夫」匾",
+     "level": "一般古物",
+     "registered": "",
+     "note": "1794年臺灣兵備道楊廷理題贈，取自《孟子》，邊框雕九龍與海水江崖紋"
+    }
+   ],
    "ichIds": [
     "ich-a-qiedong"
    ]
