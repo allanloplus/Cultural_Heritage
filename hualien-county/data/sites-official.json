@@ -341,7 +341,7 @@
  },
  {
   "id": "hualian-jiaotongbutaitie",
-  "name": "交通部台鐵管理局花蓮管理處",
+  "name": "鐵道部花蓮港出張所",
   "category": "歷史建築",
   "level": "",
   "town": "花蓮市",
@@ -1000,6 +1000,25 @@
   "url": "https://nchdb.boch.gov.tw/assets/advanceSearch/historicalBuilding/20090813000005",
   "caseId": "20090813000005",
   "officialImg": "https://data.boch.gov.tw/upload/representImageFile/2023-04-10/f4f97e96-3c74-4206-9542-017c0afbb50f/e壽豐-碧連寺10.jpg",
+  "ownership": "私有"
+ },
+ {
+  "id": "shoufeng-zhoufengyongxiao",
+  "name": "周峯永校長故居",
+  "category": "紀念建築",
+  "level": "",
+  "town": "壽豐鄉",
+  "types": [
+   "宅第"
+  ],
+  "announced": "2026-12-03",
+  "address": "壽豐鄉月眉村月眉路三段27號",
+  "lat": 23.846381,
+  "lng": 121.541324,
+  "open": "",
+  "url": "https://nchdb.boch.gov.tw/assets/advanceSearch/commemorativeBuilding/20261217000001",
+  "caseId": "20261217000001",
+  "officialImg": "https://data.boch.gov.tw/upload/representImageFile/2026-12-10/0a48e0b9-01f4-4f40-93c0-062d8d4963ca/S__480067627_0.jpg",
   "ownership": "私有"
  },
  {
